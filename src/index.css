@@ -3193,6 +3193,48 @@ button.hero-metric-value {
   border-radius: 16px;
   background: transparent;
 }
+.track-wallets {
+  border: 1px solid var(--mode-line);
+  border-radius: 20px;
+  background: var(--mode-surface);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.track-wallets-heading {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--mode-ink);
+}
+.track-wallets-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.track-wallet-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.track-wallet-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--mode-ink);
+  min-width: 90px;
+}
+.track-wallet-address {
+  font-size: 0.85rem;
+  color: var(--mode-muted);
+  overflow-wrap: anywhere;
+}
+
 .outdex-list {
   display: flex;
   flex-direction: column;
