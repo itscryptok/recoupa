@@ -277,6 +277,7 @@ const chainLabels: Record<string, string> = {
   solana: 'Solana',
   base: 'Base',
   ethereum: 'Ethereum',
+  rh: 'Robinhood',
 };
 
 function formatChain(chain: string) {
@@ -346,6 +347,31 @@ function Mark() {
   );
 }
 
+const TRACK_WALLETS: { label: string; address: string }[] = [
+  { label: 'Solana', address: 'AbdxAjVQcqD7BE1sFRthhzKytQQQyi6EAMJAkrsHyTWd' },
+  { label: 'Robinhood', address: '0x7332A0fA2862076EdfA59f8369F90B6F035e21f5' },
+];
+
+function TrackWallets() {
+  return (
+    <div className="track-wallets">
+      <h2 className="track-wallets-heading">Track what we buy here</h2>
+      <ul className="track-wallets-list">
+        {TRACK_WALLETS.map((wallet) => (
+          <li key={wallet.label} className="track-wallet-row">
+            <span className="track-wallet-label">{wallet.label}</span>
+            <span className="track-wallet-address font-mono">{wallet.address}</span>
+            <CopyButton
+              value={wallet.address}
+              label={`Copy ${wallet.label} wallet address`}
+            />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function LandingPage() {
   const [caCopied, setCaCopied] = useState(false);
   const copyCa = async () => {
@@ -408,6 +434,7 @@ function LandingPage() {
           enter here
         </Link>
       </div>
+      <TrackWallets />
     </main>
   );
 }
@@ -922,7 +949,9 @@ function ExplorePage() {
               )}
 
               {destination === 'Outdex500' && (
-                <div className="outdex-list">
+                <>
+                  <TrackWallets />
+                  <div className="outdex-list">
                   <div className="list-freshness">
                     Updated {LISTING_UPDATED} · {tokenList.length} listings
                   </div>
@@ -1002,7 +1031,8 @@ function ExplorePage() {
                       </div>
                     </article>
                   ))}
-                </div>
+                  </div>
+                </>
               )}
 
               {destination === 'Claim' && <ClaimSection />}
