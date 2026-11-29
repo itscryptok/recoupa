@@ -14,6 +14,8 @@
 // added from the Recoupa44 lists (latest DexScreener data at add time),
 // placed above RCFI so the Recoupa token stays last on the list.
 // Nov 27, 2026 at his order: CTRL and UPOCH removed from this file.
+// Nov 29, 2026 at his order: HEPH and ZOLVA added from the Recoupa44 lists
+// (latest data at add time), placed above RCFI so the Recoupa token stays last.
 // The removed entries are preserved in git history.
 // Order is the order of his picks. RELAY and RCFI (Recoupa) moved to the
 // bottom Nov 20, 2026 at his order. The recoupa44 set is preserved in git
@@ -35,7 +37,7 @@ export type OutdexListing = {
   description: string;
 };
 
-export const LISTING_UPDATED = "Nov 28, 2026, 9:22 AM CST";
+export const LISTING_UPDATED = "Nov 29, 2026, 8:10 AM CST";
 
 export const outdexListings: OutdexListing[] = [
   {
@@ -97,6 +99,36 @@ export const outdexListings: OutdexListing[] = [
     priceUsd: 0.00003495,
     priceChange24: -6.31,
     description: "OPEQ is a quantum-resistant smart wallet for the Solana blockchain. Funds sit at a program-derived address with no Ed25519 key, authorized by one-time hash-based signatures.",
+  },
+  {
+    symbol: "HEPH",
+    name: "HEPH AI",
+    mint: "0x3b6e95b2ed4976f54cdf551468d9c8f1e132e9a4",
+    chain: "rh",
+    mcap: 56799.52,
+    ageDays: 9.7,
+    txns24: 398,
+    vol24: 32944.46,
+    liqUsd: 18986.12,
+    dex: "pons-v2-dex",
+    priceUsd: 0.00006377,
+    priceChange24: null,
+    description: "The agentic DePIN layer for Physical AI. Robots, drones & chargers that earn, pay and burn. Built on Robinhood Chain.",
+  },
+  {
+    symbol: "ZOLVA",
+    name: "Zolva Agent",
+    mint: "0x8e04549484d0612be8373a0263b11928a5f7681f",
+    chain: "rh",
+    mcap: 45379.48,
+    ageDays: 18.9,
+    txns24: 90,
+    vol24: 6524.21,
+    liqUsd: 17450.04,
+    dex: "pons-v2-dex",
+    priceUsd: 0.0000524,
+    priceChange24: null,
+    description: "Zolva is a platform for building, backtesting and running automated trading agents on Robinhood Chain. Agents trade tokenized US stocks plus ETH and BTC, start on paper money, and keep a public decision log of every trade.",
   },
   {
     symbol: "RCFI",
