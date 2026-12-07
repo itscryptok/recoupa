@@ -20,6 +20,7 @@
 // Order is the order of his picks. RELAY and RCFI (Recoupa) moved to the
 // bottom Nov 20, 2026 at his order. The recoupa44 set is preserved in git
 // history and in ~/workspace/token-scans/runs/recoupa44-20261115-final.json.
+// Dec 7, 2026 at his order: OPEQ moved to #1, SHADE moved to #5.
 
 export type OutdexListing = {
   symbol: string;
@@ -41,19 +42,19 @@ export const LISTING_UPDATED = "Dec 7, 2026, 9:22 AM CST";
 
 export const outdexListings: OutdexListing[] = [
   {
-    symbol: "SHADE",
-    name: "Shade",
-    mint: "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+    symbol: "OPEQ",
+    name: "OPEQ",
+    mint: "9tpHqTJ2d8jMZJjZzsf9MCfnCEmbAjsqjPJ56PzSpump",
     chain: "solana",
-    mcap: 11418,
-    ageDays: 24.8,
-    txns24: 123,
-    vol24: 6348.65,
-    liqUsd: 7253.76,
-    dex: "meteora",
-    priceUsd: 0.00001144,
-    priceChange24: 14.18,
-    description: "The official token of Shade, the private token launchpad on Solana. Launch from a stealth deployer no wallet ever funded. Built on Helius Privacy Rings.",
+    mcap: 134837,
+    ageDays: 50,
+    txns24: 2547,
+    vol24: 111198.96,
+    liqUsd: 28165.06,
+    dex: "pumpswap",
+    priceUsd: 0.0001415,
+    priceChange24: 80.31,
+    description: "OPEQ is a quantum-resistant smart wallet for the Solana blockchain. Funds sit at a program-derived address with no Ed25519 key, authorized by one-time hash-based signatures.",
   },
   {
     symbol: "FOOD",
@@ -86,21 +87,6 @@ export const outdexListings: OutdexListing[] = [
     description: "ChimpX is building Mojo AI, DeFi for Everyone. $CHIMP is the community token of ChimpX, the SuperApp of Solana that lets you control multiple dapps with AI.",
   },
   {
-    symbol: "OPEQ",
-    name: "OPEQ",
-    mint: "9tpHqTJ2d8jMZJjZzsf9MCfnCEmbAjsqjPJ56PzSpump",
-    chain: "solana",
-    mcap: 134837,
-    ageDays: 50,
-    txns24: 2547,
-    vol24: 111198.96,
-    liqUsd: 28165.06,
-    dex: "pumpswap",
-    priceUsd: 0.0001415,
-    priceChange24: 80.31,
-    description: "OPEQ is a quantum-resistant smart wallet for the Solana blockchain. Funds sit at a program-derived address with no Ed25519 key, authorized by one-time hash-based signatures.",
-  },
-  {
     symbol: "HEPH",
     name: "HEPH AI",
     mint: "0x3b6e95b2ed4976f54cdf551468d9c8f1e132e9a4",
@@ -114,6 +100,21 @@ export const outdexListings: OutdexListing[] = [
     priceUsd: 0.00006377,
     priceChange24: null,
     description: "The agentic DePIN layer for Physical AI. Robots, drones & chargers that earn, pay and burn. Built on Robinhood Chain.",
+  },
+  {
+    symbol: "SHADE",
+    name: "Shade",
+    mint: "12bTtDLSegj1rw2oxXWYm63Rxw5QxkVSXDHCEvRShaDe",
+    chain: "solana",
+    mcap: 11418,
+    ageDays: 24.8,
+    txns24: 123,
+    vol24: 6348.65,
+    liqUsd: 7253.76,
+    dex: "meteora",
+    priceUsd: 0.00001144,
+    priceChange24: 14.18,
+    description: "The official token of Shade, the private token launchpad on Solana. Launch from a stealth deployer no wallet ever funded. Built on Helius Privacy Rings.",
   },
   {
     symbol: "ZOLVA",
